@@ -14,6 +14,8 @@ I've written code since high school. I'm not a professional engineer, and that h
 
 ### ✍️ Writing
 
+- [The Future of Data-Driven VC Is Headless](https://jelmerdejong.com/posts/the-future-of-data-driven-vc-is-headless/)
+- [AI software factory: how non-engineers ship software at RTP](https://jelmerdejong.com/posts/ai-software-factory/)
 - [Fifty builders, zero IT sprawl: the stack behind our AI push](https://jelmerdejong.com/posts/fifty-builders-zero-it-sprawl-the-stack-behind-our-ai-push/)
 - [Building an AI-native firm in 30 days. Except we didn't.](https://jelmerdejong.com/posts/building-an-ai-native-firm-in-30-days-except-we-didnt/)
 - [Why We Believe in Data Driven Venture Capital](https://jelmerdejong.com/posts/why-we-believe-in-data-driven-venture-capital/)
